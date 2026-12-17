@@ -1,0 +1,434 @@
+[
+  {
+    "session": 1,
+    "week": 1,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "Architecture inventory and requirements"
+  },
+  {
+    "session": 2,
+    "week": 1,
+    "tracks": [
+      "Agentic",
+      "Production"
+    ],
+    "lab": "FastAPI health endpoint and tests"
+  },
+  {
+    "session": 3,
+    "week": 1,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "Local LLM call and baseline"
+  },
+  {
+    "session": 4,
+    "week": 1,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "Git branches and CI basics"
+  },
+  {
+    "session": 5,
+    "week": 1,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "Agent routing and failure handling"
+  },
+  {
+    "session": 6,
+    "week": 1,
+    "tracks": [
+      "AI SDLC",
+      "Catch-up"
+    ],
+    "lab": "Container smoke test and weekly review"
+  },
+  {
+    "session": 7,
+    "week": 2,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "Document ingestion and chunking"
+  },
+  {
+    "session": 8,
+    "week": 2,
+    "tracks": [
+      "Agentic",
+      "Production"
+    ],
+    "lab": "Embeddings and Qdrant retrieval"
+  },
+  {
+    "session": 9,
+    "week": 2,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "Agent tools and contracts"
+  },
+  {
+    "session": 10,
+    "week": 2,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "API authentication and testing"
+  },
+  {
+    "session": 11,
+    "week": 2,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "RAG quality evaluation"
+  },
+  {
+    "session": 12,
+    "week": 2,
+    "tracks": [
+      "AI SDLC",
+      "Catch-up"
+    ],
+    "lab": "Docker Compose integration and weekly review"
+  },
+  {
+    "session": 13,
+    "week": 3,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "Hybrid retrieval design"
+  },
+  {
+    "session": 14,
+    "week": 3,
+    "tracks": [
+      "Agentic",
+      "FDE"
+    ],
+    "lab": "Reranking and retrieval evaluation"
+  },
+  {
+    "session": 15,
+    "week": 3,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "MCP tool safety"
+  },
+  {
+    "session": 16,
+    "week": 3,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "Persistent state and checkpointing"
+  },
+  {
+    "session": 17,
+    "week": 3,
+    "tracks": [
+      "FDE",
+      "Production"
+    ],
+    "lab": "Retry and idempotency"
+  },
+  {
+    "session": 18,
+    "week": 3,
+    "tracks": [
+      "AI SDLC",
+      "FDE / catch-up"
+    ],
+    "lab": "Crash recovery test and review"
+  },
+  {
+    "session": 19,
+    "week": 4,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "Cloud architecture and budgets"
+  },
+  {
+    "session": 20,
+    "week": 4,
+    "tracks": [
+      "Agentic",
+      "FDE"
+    ],
+    "lab": "Terraform plan and infrastructure alternatives"
+  },
+  {
+    "session": 21,
+    "week": 4,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "CI pipeline tests"
+  },
+  {
+    "session": 22,
+    "week": 4,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "Secrets and RBAC"
+  },
+  {
+    "session": 23,
+    "week": 4,
+    "tracks": [
+      "FDE",
+      "Production"
+    ],
+    "lab": "Staging and rollback design"
+  },
+  {
+    "session": 24,
+    "week": 4,
+    "tracks": [
+      "AI SDLC",
+      "FDE / catch-up"
+    ],
+    "lab": "Deployment smoke test and review"
+  },
+  {
+    "session": 25,
+    "week": 5,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "Capacity estimation"
+  },
+  {
+    "session": 26,
+    "week": 5,
+    "tracks": [
+      "Agentic",
+      "FDE"
+    ],
+    "lab": "Caching and cache invalidation"
+  },
+  {
+    "session": 27,
+    "week": 5,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "Queue design and backpressure"
+  },
+  {
+    "session": 28,
+    "week": 5,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "Kafka/streaming concepts"
+  },
+  {
+    "session": 29,
+    "week": 5,
+    "tracks": [
+      "FDE",
+      "Production"
+    ],
+    "lab": "Database scaling trade-offs"
+  },
+  {
+    "session": 30,
+    "week": 5,
+    "tracks": [
+      "AI SDLC",
+      "FDE / catch-up"
+    ],
+    "lab": "Load baseline and review"
+  },
+  {
+    "session": 31,
+    "week": 6,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "MLflow experiment tracking"
+  },
+  {
+    "session": 32,
+    "week": 6,
+    "tracks": [
+      "Agentic",
+      "FDE"
+    ],
+    "lab": "DVC and reproducible artifacts"
+  },
+  {
+    "session": 33,
+    "week": 6,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "Model registry and promotion"
+  },
+  {
+    "session": 34,
+    "week": 6,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "Kind Kubernetes manifests"
+  },
+  {
+    "session": 35,
+    "week": 6,
+    "tracks": [
+      "FDE",
+      "Production"
+    ],
+    "lab": "Automated rollback and monitoring"
+  },
+  {
+    "session": 36,
+    "week": 6,
+    "tracks": [
+      "AI SDLC",
+      "FDE / catch-up"
+    ],
+    "lab": "ML lifecycle drill and review"
+  },
+  {
+    "session": 37,
+    "week": 7,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "SLI/SLO and metrics design"
+  },
+  {
+    "session": 38,
+    "week": 7,
+    "tracks": [
+      "Agentic",
+      "FDE"
+    ],
+    "lab": "Prometheus and Grafana"
+  },
+  {
+    "session": 39,
+    "week": 7,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "OpenTelemetry tracing"
+  },
+  {
+    "session": 40,
+    "week": 7,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "LLM cost/quality tracking"
+  },
+  {
+    "session": 41,
+    "week": 7,
+    "tracks": [
+      "FDE",
+      "Production"
+    ],
+    "lab": "Load test and compare baselines"
+  },
+  {
+    "session": 42,
+    "week": 7,
+    "tracks": [
+      "AI SDLC",
+      "FDE / catch-up"
+    ],
+    "lab": "Performance tuning and review"
+  },
+  {
+    "session": 43,
+    "week": 8,
+    "tracks": [
+      "Core",
+      "Production"
+    ],
+    "lab": "Fault injection and alerts"
+  },
+  {
+    "session": 44,
+    "week": 8,
+    "tracks": [
+      "Agentic",
+      "FDE"
+    ],
+    "lab": "Incident triage and mitigation"
+  },
+  {
+    "session": 45,
+    "week": 8,
+    "tracks": [
+      "Core",
+      "Agentic"
+    ],
+    "lab": "Recovery and postmortem"
+  },
+  {
+    "session": 46,
+    "week": 8,
+    "tracks": [
+      "Production",
+      "AI SDLC"
+    ],
+    "lab": "Security and model fallback"
+  },
+  {
+    "session": 47,
+    "week": 8,
+    "tracks": [
+      "FDE",
+      "Production"
+    ],
+    "lab": "End-to-end architecture defense"
+  },
+  {
+    "session": 48,
+    "week": 8,
+    "tracks": [
+      "AI SDLC",
+      "FDE / catch-up"
+    ],
+    "lab": "Final demonstration and retrospective"
+  }
+]
