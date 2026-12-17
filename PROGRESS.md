@@ -8,7 +8,7 @@ Reported by the learner; this tracker does not verify course completion or tests
 
 | Session | Week | Status | Date | Actual minutes | Log |
 |---:|---:|---|---|---:|---|
-| 01 | 1 | not started | — | 0 | — |
+| 01 | 1 | planned | 2026-12-17 | 0 | [Log](daily/day-01.md) |
 | 02 | 1 | not started | — | 0 | — |
 | 03 | 1 | not started | — | 0 | — |
 | 04 | 1 | not started | — | 0 | — |
