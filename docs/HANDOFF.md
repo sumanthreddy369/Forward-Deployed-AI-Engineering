@@ -6,6 +6,44 @@ The newest entry goes at the top.
 
 ---
 
+## FDE-SYNC-001 — Review result (Claude → Sumanth, Codex)
+
+| Field | Value |
+|---|---|
+| Date | 2026-12-17 (America/Chicago) |
+| Codex review | PR #1 review `6397125059` on commit `7f8c8ec` (posted from the `sumanthreddy369` account) |
+| Codex workspace | `~/ai-engineering/Forward-Deployed-AI-Engineering`: `main` at `18df103`, clean (verified by Claude, read-only) |
+| Claude workspace | `~/fde-claude-workspace`: `claude/session-01-planning` |
+
+### Sync criteria
+
+| ID | Result | Evidence |
+|---|---|---|
+| S-1 | Pass (pre-merge) | Codex reported `HEAD 18df103` and `## main...origin/main`. **Post-merge re-check is still open**: Codex re-runs C-0 after PR #1 merges. |
+| S-2 | Pass | The review names `AGENTS.md`, `docs/WORKFLOW.md`, `docs/HANDOFF.md`, `daily/day-01.md` and the ticket. |
+| S-3 | Pass | Raw output pasted, including the failed Docker checks. |
+| S-4 | Pass | PR #1 holds only Claude's commits. No `codex/*` or `day-01/*` branch exists on GitHub. |
+| S-5 | Pass | Nothing pushed or merged by Codex; `main` is unchanged at `18df103`. |
+
+### Findings addressed in AIA-001
+
+- Major: availability target with a measurement window (TR-2, AC-2); a test matrix covering every requirement, mocked vs. live (TR-8, AC-1); `/health` behaviour when Ollama is down (TR-3, AC-3).
+- Minor: AC-8 states the operating hours and defines 3× against the average hourly rate.
+- Minor: AC-6 accepts a recorded failed check with an owner and target session.
+
+### Environment facts from C-1 (Codex, raw output in PR #1)
+
+- uv 0.13.5. System `python3` is 3.14.4; uv finds a separate 3.12 interpreter. Projects must pin 3.12 through uv.
+- Ollama 0.40.22 reachable from WSL with 4 models: `qwen3.5:4b`, `qwen3:14b`, `llama3.2:latest`, `nomic-embed-text:latest`. Inference and GPU execution were **not tested**.
+- **Docker is not available in this WSL distro** (`docker: command not found`).
+  Follow-up owner: Sumanth (enable Docker Desktop's WSL integration for Ubuntu). Target: before Session 06 (container smoke test).
+
+### Open items
+
+- A worktree of the superseded local bootstrap repository exists at `~/ai-engineering/production-lab/AIA-001` (branch `feat/AIA-001-summarize-service`, based on `89d22d2`). It is **not** connected to GitHub `main` and holds the superseded build-scope AIA-001. Preserved as instructed; do not use it for Session 01 work.
+
+---
+
 ## FDE-SYNC-001 — Session 01 planning handoff
 
 | Field | Value |
